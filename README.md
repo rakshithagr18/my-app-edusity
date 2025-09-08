@@ -1,1 +1,1 @@
-# my-app-edusity
+# my-app.git
